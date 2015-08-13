@@ -1,1 +1,1 @@
-Welcome to the ocp-testing wiki!
+Welcome to the OCT(Open Container Testing) wiki!
